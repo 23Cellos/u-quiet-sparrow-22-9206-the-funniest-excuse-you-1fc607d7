@@ -11,15 +11,18 @@ import os
 ENTRY = "My 6 a.m. robot vacuum snagged my charger, dragged my still-ringing phone under the sofa, and I slept until nine."
 
 
+def _write(path: str, text: str) -> None:
+    with open(path, "w", encoding="utf-8", newline="\n") as handle:
+        handle.write(text)
+
+
 def main() -> None:
+    assert 1 <= len(ENTRY) <= 120 and "\n" not in ENTRY
     try:
         os.makedirs("/output", exist_ok=True)
-        path = "/output/entry.txt"
-        with open(path, "w", encoding="utf-8", newline="\n") as handle:
-            handle.write(ENTRY)
+        _write("/output/entry.txt", ENTRY)
     except OSError:
-        with open("entry.txt", "w", encoding="utf-8", newline="\n") as handle:
-            handle.write(ENTRY)
+        _write("entry.txt", ENTRY)
     print(ENTRY)
 
 
