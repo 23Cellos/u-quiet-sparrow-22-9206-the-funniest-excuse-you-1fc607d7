@@ -2,7 +2,7 @@
 
 ## The entry
 
-> My 6 a.m. robot vacuum snagged my charger, dragged my ringing phone under the sofa, and I slept until nine.
+> My 6 a.m. robot vacuum snagged my charger, dragged my still-ringing phone under the sofa, and I slept until nine.
 
 ## Why this line, against the judge's criteria
 
@@ -38,12 +38,12 @@ it does so with a scene nobody has heard before.
 
 ## Character count
 
-The entry is 107 characters, within the 120-character limit, on a single
+The entry is 113 characters, within the 120-character limit, on a single
 line, with no trailing padding.
 
 ## Checks run
 
 - Ran `python3 main.py`.
 - Verified the written `entry.txt` holds exactly the entry text as UTF-8.
-- Counted the entry at 107 characters (limit 120) and confirmed the
+- Counted the entry at 113 characters (limit 120) and confirmed the
   program prints only the entry.

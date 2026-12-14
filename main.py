@@ -1,14 +1,14 @@
-"""The funniest excuse you overslept with: a one-line entry (107 characters).
+"""The funniest excuse you overslept with: a one-line entry (113 characters).
 
 The excuse is a chain reaction the reader can picture in one pass: the
-6 a.m. robot vacuum snags the phone charger and drags the ringing phone
-under the sofa, so the sleeper sleeps on until nine. Three verbs --
+6 a.m. robot vacuum snags the phone charger and drags the still-ringing
+phone under the sofa, so the sleeper sleeps on until nine. Three verbs --
 snagged, dragged, slept -- carry the whole story.
 """
 
 import os
 
-ENTRY = "My 6 a.m. robot vacuum snagged my charger, dragged my ringing phone under the sofa, and I slept until nine."
+ENTRY = "My 6 a.m. robot vacuum snagged my charger, dragged my still-ringing phone under the sofa, and I slept until nine."
 
 
 def main() -> None:
